@@ -1,0 +1,29 @@
+[
+  {
+    "id": 0,
+    "artist": "The Beatles",
+    "title": "Yellow Submarine",
+    "description": "Yellow Submarine is the tenth studio album by English rock band the Beatles, released on 13 January 1969 in the United States and on 17 January 1969 in the United Kingdom.",
+    "year": 1969,
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ac/TheBeatles-YellowSubmarinealbumcover.jpg/220px-TheBeatles-YellowSubmarinealbumcover.jpg",
+    "tracks": []
+  },
+  {
+    "id": 1,
+    "artist": "The Beatles",
+    "title": "Abbey Road",
+    "description": "Abbey Road is the eleventh studio album by English rock band the Beatles, released on 26 September 1969 by Apple Records.",
+    "year": 1969,
+    "image": "https://upload.wikimedia.org/wikipedia/en/4/42/Beatles_-_Abbey_Road.jpg",
+    "tracks": []
+  },
+  {
+    "id": 2,
+    "artist": "The Beatles",
+    "title": "Let It Be",
+    "description": "Let It Be is the twelfth and final studio album by the English rock band the Beatles. It was released on 8 May 1970, almost a month after the group's break up.",
+    "year": 1970,
+    "image": "https://th.bing.com/th/id/R.b85dbc5fa5f468df1bd0431a346dc9e4?rik=NqKFgbPw1sylEA&riu=http%3a%2f%2fwww.beatlesebooks.com%2ffiles%2f1619622%2fuploaded%2flet+it+be+picture+sleeve+new.jpg&ehk=zA1BLDkwqzVzZ6ILY4fn7WsdZScxi%2f18BXPAsOU2zfw%3d&risl=&pid=ImgRaw&r=0",
+    "tracks": []
+  }
+]
