@@ -2,8 +2,12 @@
 
 import Link from 'next/link';
 import { useEffect } from 'react';
+import { useSession } from 'next-auth/react';
 
 export default function NavBar() {
+  const { data: session } = useSession();
+  const isAdmin = session?.user?.role === "admin";
+
   useEffect(() => {
     // @ts-expect-error: Bootstrap's JavaScript bundle lacks TypeScript definitions.
     // This dynamic import loads Bootstrap's collapse, dropdown, and modal functionality on the client.
@@ -13,7 +17,7 @@ export default function NavBar() {
 
   return (
     <nav className="navbar navbar-expand-lg navbar-light bg-light">
-      <span className="navbar-brand">My Music</span>
+      <Link href="/" className="navbar-brand">Music App</Link>
       <button
         className="navbar-toggler"
         type="button"
@@ -27,15 +31,25 @@ export default function NavBar() {
       </button>
       <div className="collapse navbar-collapse" id="navbarNavAltMarkup">
         <div className="navbar-nav">
-          <Link href="/" className="nav-item nav-link">
-            Main
-          </Link>
-          <Link href="/new" className="nav-item nav-link">
-            New
-          </Link>
+          {isAdmin && (
+            <Link href="/new" className="nav-item nav-link">
+              New Album
+            </Link>
+          )}
           <Link href="/about" className="nav-item nav-link">
             About
           </Link>
+          {/* --- NextAuth Links --- */}
+          {!session && (
+            <Link href="/api/auth/signin" className="nav-item nav-link">
+              Sign In
+            </Link>
+          )}
+          {session && (
+            <Link href="/api/auth/signout" className="nav-item nav-link">
+              Sign Out
+            </Link>
+          )}
         </div>
       </div>
     </nav>
